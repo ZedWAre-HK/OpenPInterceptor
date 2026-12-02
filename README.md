@@ -1,5 +1,7 @@
 # OpenPInterceptor
 
+### 交流群1034490636
+
 本项目由最初加密的末影珍珠防空炮脚本（[PInterceptor.java](./PInterceptor.java)）进行反编译与还原所得（[OpenPInterceptor.java](./OpenPInterceptor.java)），由 **ZedWAre** 完成逆向还原。
 
 > ⚠️ **注意**：目前尚未在游戏内进行实际测试确认可否正常使用；如果遇到无法使用或异常问题，请联系我进行修复。
